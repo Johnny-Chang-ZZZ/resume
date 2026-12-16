@@ -40,5 +40,7 @@ build:
     --interaction=nonstopmode \
     -recorder \
     -output-directory=/opt/resume \
-    /opt/resume/src/resume.tex
+    /opt/resume/src/resume.tex \
+    /opt/resume/src/resume-zh-tw.tex
   SAVE ARTIFACT ./resume.pdf AS LOCAL ./resume.pdf
+  SAVE ARTIFACT ./resume-zh-tw.pdf AS LOCAL ./resume-zh-tw.pdf

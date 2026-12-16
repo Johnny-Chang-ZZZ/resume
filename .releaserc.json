@@ -38,6 +38,11 @@
             "path": "./resume.pdf",
             "label": "resume.pdf",
             "name": "resume.pdf"
+          },
+          {
+            "path": "./resume-zh-tw.pdf",
+            "label": "resume-zh-tw.pdf",
+            "name": "resume-zh-tw.pdf"
           }
         ],
         "successComment": false,
