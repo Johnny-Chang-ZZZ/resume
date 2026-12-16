@@ -1,3 +1,9 @@
+## [2.6.0](https://github.com/Johnny-Chang-ZZZ/resume/compare/v2.5.1...v2.6.0) (2026-12-16)
+
+### Features
+
+* add Traditional Chinese resume ([#12](https://github.com/Johnny-Chang-ZZZ/resume/issues/12)) ([5073437](https://github.com/Johnny-Chang-ZZZ/resume/commit/5073437fdab3bee2fe1dc1ca76a59b93f3313580))
+
 ## [2.5.1](https://github.com/Johnny-Chang-ZZZ/resume/compare/v2.5.0...v2.5.1) (2026-09-15)
 
 ### Documentations
