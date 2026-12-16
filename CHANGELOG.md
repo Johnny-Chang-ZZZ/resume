@@ -1,3 +1,9 @@
+## [2.6.1](https://github.com/Johnny-Chang-ZZZ/resume/compare/v2.6.0...v2.6.1) (2026-12-16)
+
+### Bug Fixes
+
+* keep the custom domain on each Pages deploy ([#13](https://github.com/Johnny-Chang-ZZZ/resume/issues/13)) ([d3b49c8](https://github.com/Johnny-Chang-ZZZ/resume/commit/d3b49c899329841d6834688deba65c34457b9be2))
+
 ## [2.6.0](https://github.com/Johnny-Chang-ZZZ/resume/compare/v2.5.1...v2.6.0) (2026-12-16)
 
 ### Features
