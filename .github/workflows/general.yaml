@@ -44,13 +44,17 @@ jobs:
         uses: xu-cheng/latex-action@8c9adec310ed05afa3650bd2727d1e71ca1dfd0d # v2
         with:
           working_directory: src
-          root_file: resume.tex
+          root_file: |
+            resume.tex
+            resume-zh-tw.tex
           latexmk_use_lualatex: true
-      - name: Upload resume.pdf
+      - name: Upload resume PDFs
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: resume
-          path: src/resume.pdf
+          path: |
+            src/resume.pdf
+            src/resume-zh-tw.pdf
           if-no-files-found: error
 
   release:
@@ -66,7 +70,7 @@ jobs:
         uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
         with:
           persist-credentials: false
-      - name: Download resume.pdf from build-latex
+      - name: Download resume PDFs from build-latex
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           name: resume
@@ -99,15 +103,21 @@ jobs:
       - release
     runs-on: ubuntu-24.04
     steps:
-      - name: Download resume.pdf from build-latex
+      - name: Download resume PDFs from build-latex
         uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           name: resume
+      # English is the default at /resume.pdf. Other locales live at /<locale>/resume.pdf.
+      - name: Arrange site files
+        run: |
+          mkdir -p public/zh-tw
+          mv resume.pdf public/resume.pdf
+          mv resume-zh-tw.pdf public/zh-tw/resume.pdf
       - name: Deploy to gh-pages branch
         uses: peaceiris/actions-gh-pages@373f7f263a76c20808c831209c920827a82a2847 # v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: gh-pages
-          publish_dir: .
+          publish_dir: ./public
           force_orphan: true
           commit_message: 'release: update gh-pages to latest version'

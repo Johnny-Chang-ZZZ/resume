@@ -1,0 +1,80 @@
+%-------------------------------------------------------------------------------
+%  SECTION TITLE
+%-------------------------------------------------------------------------------
+\cvsection{工作經歷}
+
+
+%-------------------------------------------------------------------------------
+%  CONTENT
+%-------------------------------------------------------------------------------
+\begin{cventries}
+
+%---------------------------------------------------------
+  \cventry
+    {軟體工程師 \acvHeaderSocialSep {\fontsize{8pt}{1em}\bodyfont\upshape\color{graytext} TypeScript · PostgreSQL · Redis · NestJS · OPA · Docker · AWS}} % Job title
+    {優派 ViewSonic} % Organization
+    {台灣高雄} % Location
+    {2023 年 9 月 --- 至今} % Date(s)
+    {
+      \begin{cvitems} % Description(s) of tasks/responsibilities
+        \item {將 OPA 政策判斷邏輯重構為 \textbf{Hash Map 查找}，降低時間複雜度，授權決策速度提升 \textbf{20\%}。}
+        \item {找出效能瓶頸，將大量運算移至\textbf{非同步佇列系統}，避免 API 伺服器 CPU 使用率\textbf{經常超過 70\%} 而過載。}
+        \item {導入 \textbf{AI} 輔助工作流程，用於撰寫\textbf{文件}與\textbf{單元測試}等任務，開發效率提升 \textbf{70\%}。}
+        \item {重新設計 Redis 快取策略，避免 \textbf{cache stampede}，系統效能提升 \textbf{20\%}。}
+        \item {最佳化 Redis 指令，解決 \textbf{CPU 使用率過高的問題}，將 Redis CPU 維持在 \textbf{30\%}。}
+        \item {將 \textbf{40 多個} repository 從 Azure 遷移至 GitHub，以 \textbf{Terraform} 將基礎架構程式碼化（IaC），並部署 \textbf{self-hosted GitHub Actions runner}，取代設定不一致的舊架構，降低日常維運負擔。}
+        \item {透過 \textbf{ASG Spot Instance}、自架 CI runner、NAT 流量最佳化與 CloudFront/S3 調校，將非正式環境的基礎架構成本降低 \textbf{20\%}。}
+        \item {以 IaC 實現部署自動化，\textbf{100\%} 免除人工介入；所有版本皆透過 \textbf{CI/CD} pipeline，或可重複使用的 \textbf{Claude Code Skill} 進行 AI 輔助自助部署。}
+      \end{cvitems}
+    }
+
+%---------------------------------------------------------
+  \cventry
+    {軟體工程師 \acvHeaderSocialSep {\fontsize{8pt}{1em}\bodyfont\upshape\color{graytext} TypeScript · PostgreSQL · Redis · NuxtJS · NestJS · Docker · GCP}} % Job title
+    {Hibikiame Co., Ltd.} % Organization
+    {台灣高雄（遠端）} % Location
+    {2022 年 3 月 --- 2023 年 6 月} % Date(s)
+    {
+      \begin{cvitems} % Description(s) of tasks/responsibilities
+        \item {運用\textbf{訊息佇列}或\textbf{工作排程}，將 API 回應時間縮短 \textbf{30\%}。}
+        \item {選用 \textbf{NestJS} 與 \textbf{NuxtJS} 實現前後端分離，改善 \textbf{SEO} 表現並提升測試覆蓋率。}
+        \item {以 \textbf{Docker} 與 \textbf{Docker Compose} 建立可擴展的容器化部署，解決多項開發環境問題。}
+        \item {因應行銷資源增加、使用者預期成長 \textbf{2 至 3 倍}，將專案從\textbf{單體式架構}重構為\textbf{微服務}。}
+        \item {在發票系統設計中導入 \textbf{Event Sourcing Pattern}，提升日誌可追溯性，並建立可靠的重試流程。}
+      \end{cvitems}
+    }
+
+%---------------------------------------------------------
+  \cventry
+    {後端工程師 \acvHeaderSocialSep {\fontsize{8pt}{1em}\bodyfont\upshape\color{graytext} Flask · FastAPI · DRF · Docker · GCP}} % Job title
+    {蝦皮購物 Shopee} % Organization
+    {台灣台北} % Location
+    {2020 年 6 月 --- 2022 年 3 月} % Date(s)
+    {
+      \begin{cvitems} % Description(s) of tasks/responsibilities
+        % Bulk insert
+        \item {最佳化資料庫查詢策略，回應速度提升至 \textbf{1.5 倍}。}
+        \item {調整高資源消耗的任務，將資料庫 CPU 負載從 \textbf{80\%} 降至 \textbf{40\%}。}
+        \item {將第三方物流與訂單資訊整合至公司產品，訂單量提升 \textbf{10\%}。}
+        \item {將專案從 \textbf{Flask} 重構為 \textbf{FastAPI}，實現\textbf{程式碼即文件}，並支援 \textbf{async} 與 \textbf{type hint}。}
+        \item {整合 \textbf{ChatBot} 與 Slack、Skype 等系統，將重要系統資訊通知相關人員。}
+      \end{cvitems}
+    }
+
+%---------------------------------------------------------
+  \cventry
+    {軟體工程師 \acvHeaderSocialSep {\fontsize{8pt}{1em}\bodyfont\upshape\color{graytext} Django · MongoDB · GCP · Scrapy}} % Job title
+    {Pi Software Co., Ltd.} % Organization
+    {台灣高雄} % Location
+    {2019 年 2 月 --- 2020 年 5 月} % Date(s)
+    {
+      \begin{cvitems} % Description(s) of tasks/responsibilities
+        \item {設計架構並從 0 到 1 開發最小可行產品（MVP）：\textbf{housemate.tw}。}
+        \item {維護並最佳化 \textbf{zi.media} API 伺服器，網站 Alexa 台灣排名最高達\textbf{第 33 名}。}
+        \item {將多項任務拆分至背景執行，解決回應時間超過 \textbf{10 秒}的問題。}
+        \item {維護 \textbf{ADbot} 網站廣告系統（Python 後端、JavaScript 前端），每日使用者超過 \textbf{50 萬}人。}
+      \end{cvitems}
+    }
+
+%---------------------------------------------------------
+\end{cventries}
