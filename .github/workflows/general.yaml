@@ -119,5 +119,7 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: gh-pages
           publish_dir: ./public
+          # Each deploy replaces the whole branch. Without CNAME, Pages drops the custom domain.
+          cname: me.johnny-zzz.cc
           force_orphan: true
           commit_message: 'release: update gh-pages to latest version'
